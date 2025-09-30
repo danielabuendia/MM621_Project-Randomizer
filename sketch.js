@@ -49,7 +49,7 @@ function ensureOffsets(cat, n) {
 }
 
 function preload() {
-  bg = loadImage("images/IMG_8036.JPG", (img) => {
+  bg = loadImage("./images/IMG_8036.JPG", (img) => {
     SCENE_W = img.width;
     SCENE_H = img.height;
   });
